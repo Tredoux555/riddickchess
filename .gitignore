@@ -41,3 +41,9 @@ next-env.d.ts
 
 # OS
 Thumbs.db
+
+# Secrets and tokens
+*token*.txt
+*secret*.txt
+*password*.txt
+My classical token.txt
